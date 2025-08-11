@@ -1,0 +1,17 @@
+hero :
+  name : anqila
+  word : fire
+  hp : 450
+
+heros_name:
+  - anqila
+  - qiao
+
+heros:
+  name: qiao
+  word: shoot
+  hp: 400
+
+heros_name_list:
+  - anqila
+  - qiao
